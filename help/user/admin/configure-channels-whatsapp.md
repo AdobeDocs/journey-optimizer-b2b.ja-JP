@@ -100,7 +100,7 @@ WhatsApp メッセージを送信する前に、Journey Optimizer B2B Edition環
 
    ![WhatsApp設定API資格情報は、ビジネスアカウントを選択します](./assets/config-whatsapp-channels-api-credentials-details.png){width="500" zoomable="yes"}
 
-1. WhatsApp メッセージの送信に使用する&#x200B;**[!UICONTROL 送信者名]**&#x200B;を選択します。
+1. WhatsApp メッセージの送信に使用する&#x200B;**[!UICONTROL 送信者名]**&#x200B;をSelectします。
 
    電話番号の設定は自動的に入力されます。
 
@@ -153,7 +153,7 @@ do we have advanced logs? How are they enabled?
 >[!CONTEXTUALHELP]
 >id="ajo_b2b_admin_whatsapp-webhook-inbound-keyword"
 >title="キーワードの入力"
->abstract="ユーザーがテキスト入力した内容に基づいて特定の自動応答をトリガーするキーワードを定義できます。 キーワードでは、大文字と小文字は区別されません（stop と STOP は同じように処理されます）。"
+>abstract="ユーザーがテキスト入力した内容に基づいて特定の自動応答をトリガーするキーワードを定義できます。 キーワードでは、大文字と小文字を区別しません（stop と STOP は同じように処理されます）。"
 
 >[!CONTEXTUALHELP]
 >id="ajo_b2b_admin-whatsapp-webhook-webhook-url"
@@ -254,7 +254,7 @@ Webhookが送信されたら、トークンとURL値を取得し、Metaに登録
    >
    >名前は文字（A ～ Z）で始まる必要があり、英数字、アンダースコア （`_`）、ドット （`.`）、ハイフン （`-`）のみを含めることができます。
 
-1. **[!UICONTROL チャネルを選択]**&#x200B;するには、`WhatsApp`を選択します。
+1. **[!UICONTROL Select channel]**&#x200B;で、`WhatsApp`を選択します。
 
    <!-- 1. For **[!UICONTROL Marketing action]**, select one or more marketing actions to associate consent policies with this configuration. -->
 
