@@ -97,7 +97,7 @@ ht-degree: 1%
 
 [!DNL Journey Optimizer B2B Edition]人のジャーニーが登録解除イベントをリッスンし、[!DNL Marketo Engage] キャンペーンを直接呼び出します。 このオプションは最速で、ほぼリアルタイムの抑制を提供します。 変更は、既存の[!DNL Marketo Engage] ソース接続を通じて[!DNL Experience Platform]に戻ります。
 
-![ ユーザージャーニーが[!DNL Marketo Engage] キャンペーンをリクエストして、メールの購読解除と同意の同期を記録します。](./assets/opt-out-option-1-journey-action.svg){width="800" zoomable="yes"}
+![&#x200B; ユーザージャーニーが[!DNL Marketo Engage] キャンペーンをリクエストして、メールの購読解除と同意の同期を記録します。](./assets/opt-out-option-1-journey-action.svg){width="800" zoomable="yes"}
 
 **データフロー：**
 
