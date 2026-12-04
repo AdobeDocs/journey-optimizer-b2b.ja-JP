@@ -35,9 +35,9 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '415'
+source-wordcount: '429'
 ht-degree: 2%
 ---
 # チャネルメッセージにおける同意
@@ -45,6 +45,13 @@ ht-degree: 2%
 Adobe Journey Optimizer B2B Editionは、Adobe Experience Platform XDM プロファイルに保存されている1人あたりの同意設定を読み取り、アプリの[&#x200B; ガバナンスコントロール &#x200B;](../admin/governance.md)の一部として、メッセージ配信時に適用します。 チャネルをオプトアウトしたユーザーは、コンテンツがチャネルまたは下流のメッセージプロバイダーから送信される前に、配信から除外されます。
 
 次の節では、サポートされている各チャネルについて、Journey Optimizer B2B Editionがメッセージ送信時の同意をどのように評価するかを説明します。
+
+>[!NOTE]
+>
+>Journey Optimizer B2B Editionは現在、次の同意関連の機能をサポートしていません。
+>
+>* AEPの同意ポリシー
+>* マーケティング優先属性（`consents.marketing.preferred`）
 
 ## メール {#email}
 
@@ -58,6 +65,7 @@ Journey Optimizer B2B Editionは、[&#x200B; メールチャネル &#x200B;](../
 
 * メールを世界中からオプトアウトした人は、業務用とマークされたメールを受け取ることができます。
 * サブスクリプションレベルの環境設定はサポートされていません。
+* 実稼動のMarketo Engage インスタンスも使用する場合は、[電子メールオプトアウトとMarketo Engageの整合](./opt-out-alignment.md)を参照してください。
 
 送信された電子メールの購読解除アクティビティを確認するには、[電子メールパフォーマンスレポート &#x200B;](../dashboards/email-performance-dashboard.md)を参照してください。
 
@@ -92,10 +100,3 @@ WhatsAppの同意については、次の点を考慮してください。
 * グローバル WhatsApp属性値（`consents.marketing.whatsApp.val`）が存在する場合、同意評価に使用されます。
 * グローバル属性値が存在しないが、送信者固有のエントリが存在する場合、送信者固有のエントリが同意評価に使用されます。
 * いずれかの属性に値が存在しない場合、その人物はオプトアウトとして扱われます。
-
-## サポートなし {#not-supported}
-
-次の同意関連の機能は、現在Journey Optimizer B2B Editionではサポートされていません。
-
-* AEPの同意ポリシー
-* マーケティング優先属性（`consents.marketing.preferred`）
