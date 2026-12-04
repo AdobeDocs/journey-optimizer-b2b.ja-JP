@@ -1,10 +1,10 @@
 ---
 user-guide-title: Journey Optimizer B2B エディションのドキュメント
 user-guide-description: Adobe Journey Optimizer B2B Edition の概要と、ビルトインの生成 AI と業界最先端の自動化機能を使用して、アカウントと購買グループのジャーニーを調整する方法について説明します。
-source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 78%
+source-wordcount: '480'
+ht-degree: 77%
 ---
 
 # Journey Optimizer B2B Edition ユーザーガイド {#user}
@@ -50,7 +50,7 @@ ht-degree: 78%
   + [ジャーニーの作成と公開](./journeys/create-publish-journey.md)
   + {hide-from-toc}[ジャーニートラフィック制御](./journeys/journey-traffic-control.md)
   + [ジャーニーの再入場](./journeys/journey-re-entry.md)
-  + {hide-from-toc}[ジャーニーノード &#x200B;](./journeys/journey-nodes.md)
+  + {hide-from-toc}[ジャーニーノード ](./journeys/journey-nodes.md)
   + ジャーニーノード {#journey-nodes}
     + [アカウントオーディエンス](./journeys/account-audience-nodes.md)
     + [顧客オーディエンス](./journeys/person-audience-nodes.md)
@@ -63,6 +63,9 @@ ht-degree: 78%
     + [外部ノード](./journeys/external-nodes.md)
   + [ジャーニーの詳細](./journeys/journey-details.md)
 + ジャーニーコンテンツ {#journey-content}
+  + チャネルマーケティング管理 {#channel-marketing}
+    + [同意の概要](./content/channels-consent-preferences.md)
+    + [メールのオプトアウトの調整](./content/opt-out-alignment.md)
   + [SMS チャネル](./content/sms-authoring.md)
   + [WhatsApp チャネル](./content/whatsapp-authoring.md)
   + メールチャネル {#email-channel}
@@ -73,14 +76,13 @@ ht-degree: 78%
     + [GenStudio ワークフロー](./content/genstudio-email-workflow.md)
     + [メールデザインのダークモード](./content/email-dark-mode.md)
     + [管理されたテンプレート](./content/email-authoring-governance.md)
-    + [メールの重複排除](./content/email-deduplication.md)
+    + [メールの重複の除外](./content/email-deduplication.md)
     + [メールトラッキング](./content/email-tracking-manage.md)
   + Web チャネル {#web-channel}
     + [概要](./content/web-experiences.md)
     + [Web エクスペリエンスデザイン](./content/web-experience-design.md)
     + [単一ページアプリケーション](./content/web-single-page-applications.md)
   + [カスタムパーソナライゼーショントークン](./content/personalization-my-tokens.md)
-  + [同意の設定](./content/channels-consent-preferences.md)
 + オーディエンス {#audiences}
   + [Experience Platform オーディエンス](./audiences/account-audience-overview.md)
   + [外部オーディエンスのターゲット設定](./audiences/target-external-audience.md)
@@ -161,7 +163,7 @@ ht-degree: 78%
     + [生成AI モデル](./content/generative-ai-models.md)
   + [ブランドテーマ](./content/brand-themes.md)
   + [コンテンツ向け生成 AI](./content/generative-ai-content.md)
-  + [コンテンツの評価](./content/content-evaluation.md)
+  + [コンテンツ評価](./content/content-evaluation.md)
   + [条件付きコンテンツ](./content/conditional-content.md)
   + [コンテンツへのアクセシビリティ](./content/accessible-content.md)
   + パーソナライゼーション {#personalization}
@@ -178,7 +180,7 @@ ht-degree: 78%
     + [インテントデータ](./admin/intent-data.md)
     + [エンゲージメントスコアの重み付け](./admin/engagement-score-weighting.md)
     + [外部アクション](./admin/configure-external-actions.md)
-    + {hide-from-toc}[&#x200B; イベント収集用のデータストリームの設定](./data/aep-event-collection.md)
+    + {hide-from-toc}[ イベント収集用のデータストリームの設定](./data/aep-event-collection.md)
   + チャネル {#channels}
     + [メール設定](./admin/configure-channels-emails.md)
     + [SMS 設定](./admin/configure-channels-sms.md)
