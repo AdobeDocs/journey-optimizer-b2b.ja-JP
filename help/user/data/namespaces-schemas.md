@@ -79,7 +79,7 @@ Experience Platform Developer Console をセットアップす [!DNL Postman] �
 
 ### スクリプトの実行
 
-環境の値を設定したら、[!DNL Postman] インターフェイスを使用して、名前空間とスキーマを作成するためのスクリプトを実行します。 自動ジェネレーターユーティリティのルート フォルダーを選択し、上部のヘッダーで「**[!DNL Run]**」を選択します。
+環境の値を設定したら、[!DNL Postman] インターフェイスを使用して、名前空間とスキーマを作成するためのスクリプトを実行します。 自動ジェネレーターユーティリティのルートフォルダーをSelectし、上部のヘッダーで「**[!DNL Run]**」を選択します。
 
 ![Postman UI の名前空間およびスキーマジェネレーターのルートフォルダー &#x200B;](./assets/namespaces-schemas-postman-root-folder.png){width="500" zoomable="yes"}
 
