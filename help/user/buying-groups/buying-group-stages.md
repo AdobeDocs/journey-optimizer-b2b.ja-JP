@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -35,7 +35,7 @@ ht-degree: 2%
 
 購買グループのステージは、商談を顧客にコンバージョンする過程における購買グループの進捗状況を追跡するように設計されています。 この機能を使用して、購買グループの進捗状況を追跡し、購買グループメンバーに対する次善のアクションを特定します。
 
-単一のステージングモデル内のステージを定義し、複数のステージとそれらの間の移行フローを定義します。 ライフサイクルにエントリするために、1つ以上のステージが指定されます。 このモデルでは、ステージ Aからステージ B、C、Dまで、非線形の進行が可能です。1つのステージを、購入や署名済みの契約など、成功ステージとして指定する必要があります。 別の段階（拒否された契約や別のベンダーからの競合ソリューションの購入など）を失敗ステージとして指定するには、オプションです。 [&#x200B; インテリジェントダッシュボード &#x200B;](../dashboards/intelligent-dashboard.md)を通じてこれらのステージを監視し、購買グループがセールスオポチュニティを完了するか、オポチュニティを顧客にコンバージョンする方法を示します。
+単一のステージングモデル内のステージを定義し、複数のステージとそれらの間の移行フローを定義します。 ライフサイクルにエントリするために、1つ以上のステージが指定されます。 このモデルでは、ステージ Aからステージ B、C、Dまで、非線形の進行が可能です。1つのステージを、購入や署名済みの契約など、成功ステージとして指定する必要があります。 別の段階（拒否された契約や別のベンダーからの競合ソリューションの購入など）を失敗ステージとして指定するには、オプションです。 [ インテリジェントダッシュボード ](../dashboards/intelligent-dashboard.md)を通じてこれらのステージを監視し、購買グループがセールスオポチュニティを完了するか、オポチュニティを顧客にコンバージョンする方法を示します。
 
 ![購買グループのステージの例](assets/buying-group-stages-lifecycle-diagram.png){width="800" zoomable="yes"}
 
@@ -59,7 +59,7 @@ ht-degree: 2%
 
 1. 購買グループ ページで、「**[!UICONTROL 段階]**」タブを選択します。
 
-   ![&#x200B; ステージ タブ &#x200B;](assets/stages-tab-none.png){width="800" zoomable="yes"}
+   ![ ステージ タブ ](assets/stages-tab-none.png){width="800" zoomable="yes"}
 
    この&#x200B;_[!UICONTROL ステージ]_ タブは、モデルを作成するまで&#x200B;_空_&#x200B;の状態です。
 
@@ -67,7 +67,7 @@ ht-degree: 2%
 
 1. ダイアログで、モデルの&#x200B;**[!UICONTROL Name]** （必須）と&#x200B;**[!UICONTROL Description]** （オプション）を入力します。
 
-   ![&#x200B; モデルの名前と説明を追加](assets/stages-create-model-dialog.png){width="700" zoomable="yes"}
+   ![ モデルの名前と説明を追加](assets/stages-create-model-dialog.png){width="700" zoomable="yes"}
 
    このダイアログで「_[!UICONTROL キャンセル]_」をクリックすると、_空_&#x200B;状態の&#x200B;_[!UICONTROL ステージ]_ タブに戻ります。
 
@@ -91,7 +91,7 @@ ht-degree: 2%
 
    モデルに必要なステージが完成するまでこのステップを繰り返します。
 
-   モデルに対して定義された![&#x200B; ステージ &#x200B;](assets/stages-model-stages-added.png){width="700" zoomable="yes"}
+   モデルに対して定義された![ ステージ ](assets/stages-model-stages-added.png){width="700" zoomable="yes"}
 
 1. 定義したステージに満足したら、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
@@ -113,7 +113,7 @@ ht-degree: 2%
 
    オプションを設定する際には、フローでロジックエラーが発生するのを防ぐためのガードレールとメッセージが組み込まれています。 「_[!UICONTROL キャンセル]_」をクリックしてダイアログを閉じ、変更なしで&#x200B;_[!UICONTROL ステージ]_ タブページに戻ることができます。
 
-1. _[!UICONTROL ステージを選択]_ セクションで、フローの開始ステージと終了ステージを指定します。
+1. _[!UICONTROL Select ステージ]_ セクションで、フローの開始ステージと終了ステージを指定します。
 
    * **[!UICONTROL エントリポイントステージ]** （必須） – 購買グループの商談に1つ以上のエントリステージを指定します。
 
@@ -121,7 +121,7 @@ ht-degree: 2%
 
    * **[!UICONTROL 失敗ステージ]** （オプション） – 購買グループの商談が失敗のポイント （宛先）に達したことを示す1つ以上のステージを指定します。
 
-   ![&#x200B; エントリポイントのステージとオプションの失敗ステージを設定](./assets/stages-model-edit-stage-rules.png){width="700" zoomable="yes"}
+   ![ エントリポイントのステージとオプションの失敗ステージを設定](./assets/stages-model-edit-stage-rules.png){width="700" zoomable="yes"}
 
 1. 配信先ではないステージごとに、フローの次に来る1つ以上のステージ（トランジション）を定義します。
 
@@ -142,7 +142,7 @@ ht-degree: 2%
 | **[!UICONTROL エントリポイントステージ]** | ステージがエントリポイントステージとして有効かどうかを示します（[!UICONTROL はい]または[!UICONTROL いいえ]）。 |
 | **[!UICONTROL 宛先]** | ステージが宛先ステージ （[!UICONTROL 成功]または[!UICONTROL 失敗]）として指定されているかどうかを示します。 |
 
-![&#x200B; ドラフトモデルに対して定義されたステージとトランジションルール &#x200B;](assets/stages-model-draft-details.png){width="700" zoomable="yes"}
+![ ドラフトモデルに対して定義されたステージとトランジションルール ](assets/stages-model-draft-details.png){width="700" zoomable="yes"}
 
 ## ドラフトモデルの編集
 
@@ -176,7 +176,7 @@ _ドラフトモデルを表示するには&#x200B;:_
 
 1. _ステージルールを編集_ ダイアログで、必要に応じてフローオプションを変更します。
 
-   これらのオプションとそのモデル フローへの影響について詳しくは、[&#x200B; ワークフローと移行ルールの設定](#configure-the-workflow-and-transition-rules)を参照してください。
+   これらのオプションとそのモデル フローへの影響について詳しくは、[ ワークフローと移行ルールの設定](#configure-the-workflow-and-transition-rules)を参照してください。
 
 1. 定義されている移行ルールに問題がなければ、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
@@ -200,7 +200,7 @@ _ドラフトモデルを表示するには&#x200B;:_
 
    モデルの詳細ページに戻ると、モデルは&#x200B;_[!UICONTROL Live]_&#x200B;として指定されます。 左上の&#x200B;_戻る_&#x200B;矢印をクリックして、_[!UICONTROL ステージ]_ タブページに戻ります。
 
-![公開されたモデル &#x200B;](assets/stages-tab-model-live.png){width="700" zoomable="yes"}
+![公開されたモデル ](assets/stages-tab-model-live.png){width="700" zoomable="yes"}
 <!--
  list these later when the Published columns are working correctly
 
@@ -232,18 +232,18 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 購買グループのステージモデルを関連付ける既存のソリューションの関心ごとに、ソリューションの関心の詳細を開き、モデルを追加します。 ソリューションの関心を[作成](./solution-interests.md#create-a-solution-interest)するときに、モデルをプロパティに追加することもできます。
 
-1. 「_[!UICONTROL ソリューションへの関心]_」タブを選択します。
+1. 「_[!UICONTROL ソリューションへの関心]_」タブをSelectします。
 
 1. 次のいずれかの方法を使用して、編集するソリューションの関心のプロパティを開きます。
 
    * ソリューションの関心の名前をクリックします。
    * 省略記号（**...**）をクリックします その横にある「**[!UICONTROL 編集]**」を選択します。
 
-   ![&#x200B; ソリューションの興味の詳細メニュー](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
+   ![ ソリューションの興味の詳細メニュー](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. 購買グループステージの進行を使用するには、**[!UICONTROL 購買グループステージモデル]**&#x200B;を選択します（オプション）。
+1. 購買グループステージの進行を使用するには、**[!UICONTROL 購買グループステージモデル]**&#x200B;をSelectします（オプション）。
 
-   ![&#x200B; ソリューションの関心に対する購買グループのステージ モデルを選択](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![ ソリューションの関心に対する購買グループのステージ モデルをSelectします](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. 必要に応じて、**[!UICONTROL 既存の購買グループを更新]**&#x200B;設定を変更します。
 
@@ -253,7 +253,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 ### パスを分割
 
-[&#x200B; スプリットパスノード &#x200B;](../journeys/split-merge-paths-nodes.md#split-paths)を使用すると、購買グループの段階に応じて、アカウントレベルまたは人物レベルでフィルタリングできます。 例えば、購買グループメンバーによってパスを分割する際に、パス条件として購買グループステージを追加します。
+[ スプリットパスノード ](../journeys/split-merge-paths-nodes.md#split-paths)を使用すると、購買グループの段階に応じて、アカウントレベルまたは人物レベルでフィルタリングできます。 例えば、購買グループメンバーによってパスを分割する際に、パス条件として購買グループステージを追加します。
 
 >[!BEGINTABS]
 
@@ -263,13 +263,13 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. パスのプラス（**+**）アイコンをクリックし、「**[!UICONTROL パスを分割]**」を選択します。
 
-   ![&#x200B; ジャーニーノードを追加 – パスを分割](../journeys/assets/add-node-split.png){width="300"}
+   ![ ジャーニーノードを追加 – パスを分割](../journeys/assets/add-node-split.png){width="300"}
 
 1. 右側のノードプロパティで、分割に「**[!UICONTROL アカウント]**」を選択します。
 
 1. _[!UICONTROL パス 1]_&#x200B;に適用できる条件を定義するには、「**[!UICONTROL 条件を適用]**」をクリックします。
 
-   ![&#x200B; パスを分割ノード – 条件を追加](../journeys/assets/node-split-properties-apply-condition.png){width="500"}
+   ![ パスを分割ノード – 条件を追加](../journeys/assets/node-split-properties-apply-condition.png){width="500"}
 
 1. 分割パスを定義するには、条件エディターで購買グループフィルターを追加します。
 
@@ -279,13 +279,13 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * **[!UICONTROL 制約を追加]**&#x200B;をクリックし、**[!UICONTROL 購買グループステージ]**&#x200B;を選択します。
 
-     ![&#x200B; パスの分割ノード – 条件フィルターロジック &#x200B;](./assets/stages-split-condition-buying-group-stage.png){width="700" zoomable="yes"}
+     ![ パスの分割ノード – 条件フィルターロジック ](./assets/stages-split-condition-buying-group-stage.png){width="700" zoomable="yes"}
 
    * 「**[!UICONTROL 完了]**」をクリックします。
 
    分割パスは、右側のノードプロパティで定義されます。
 
-   ![ジャーニースプリットノードのプロパティ &#x200B;](./assets/stages-split-node-account-properties.png){width="600" zoomable="yes"}
+   ![ジャーニースプリットノードのプロパティ ](./assets/stages-split-node-account-properties.png){width="600" zoomable="yes"}
 
 1. 引き続き、分割ノードの他のパスを定義し、ジャーニーを保存します。
 
@@ -295,15 +295,15 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. パスのプラス（**+**）アイコンをクリックし、「**[!UICONTROL パスを分割]**」を選択します。
 
-   ![&#x200B; ジャーニーノードを追加 – パスを分割](../journeys/assets/add-node-split.png){width="300"}
+   ![ ジャーニーノードを追加 – パスを分割](../journeys/assets/add-node-split.png){width="300"}
 
 1. 右側のノードプロパティで、分割に&#x200B;**[!UICONTROL 人物]**&#x200B;を選択します。
 
-   条件&#x200B;_に使用される_&#x200B;属性のデフォルトは、**[!UICONTROL 人属性のみ]**&#x200B;のままにします。
+   条件&#x200B;]_に使用される_[!UICONTROL &#x200B;属性のデフォルトは、**[!UICONTROL 人属性のみ]**&#x200B;のままにします。
 
 1. _[!UICONTROL パス 1]_&#x200B;に適用できる条件を定義するには、「**[!UICONTROL 条件を適用]**」をクリックします。
 
-   ![&#x200B; パスを分割ノード – 条件を追加](../journeys/assets/node-split-properties-apply-condition.png){width="500"}
+   ![ パスを分割ノード – 条件を追加](../journeys/assets/node-split-properties-apply-condition.png){width="500"}
 
 1. 分割パスを定義するには、条件エディターで購買グループフィルターを追加します。
 
@@ -313,13 +313,13 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * **[!UICONTROL 制約を追加]**&#x200B;をクリックし、**[!UICONTROL 購買グループステージ]**&#x200B;を選択します。
 
-     ![&#x200B; パスの分割ノード – 条件フィルターロジック &#x200B;](./assets/stages-split-condition-member-of-buying-group.png){width="700" zoomable="yes"}
+     ![ パスの分割ノード – 条件フィルターロジック ](./assets/stages-split-condition-member-of-buying-group.png){width="700" zoomable="yes"}
 
    * 「**[!UICONTROL 完了]**」をクリックします。
 
    分割パスは、右側のノードプロパティで定義されます。
 
-   ![ジャーニーノード – アカウントのイベントをリッスン &#x200B;](./assets/stages-split-node-people-properties.png){width="600" zoomable="yes"}
+   ![ジャーニーノード – アカウントのイベントをリッスン ](./assets/stages-split-node-people-properties.png){width="600" zoomable="yes"}
 
 1. 引き続き、分割ノードの他のパスを定義し、ジャーニーを保存します。
 
@@ -327,7 +327,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 ### 購買グループステージのアカウントアクションの更新
 
-[&#x200B; アカウントアクションノード &#x200B;](../journeys/action-nodes.md#add-an-account-based-action)を使用して、購買グループのステージを更新できます。 このノードの定義には、ソリューションへの関心の選択と購買グループの新しいステージの定義が含まれます。
+[ アカウントアクションノード ](../journeys/action-nodes.md#add-an-account-based-action)を使用して、購買グループのステージを更新できます。 このノードの定義には、ソリューションへの関心の選択と購買グループの新しいステージの定義が含まれます。
 
 >[!NOTE]
 >
@@ -337,7 +337,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. パスのプラス（**+**）アイコンをクリックし、**[!UICONTROL アクションを実行]**&#x200B;を選択します。
 
-   ![&#x200B; ジャーニーノードを追加 – アクションを実行](../journeys/assets/add-node-action.png){width="400"}
+   ![ ジャーニーノードを追加 – アクションを実行](../journeys/assets/add-node-action.png){width="400"}
 
 1. 右側のノードプロパティで、アクションに「**[!UICONTROL アカウント]**」を選択します。
 
@@ -345,7 +345,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * **[!UICONTROL アカウントに対するアクション]**&#x200B;で、**[!UICONTROL 購買グループステージの更新]**&#x200B;を選択します。
 
-   * **[!UICONTROL ソリューションの関心を選択]**&#x200B;するには、購買グループのステージモデルに関連付けられているものを選択します。
+   * **[!UICONTROL Select ソリューションの関心]**&#x200B;で、購買グループのステージモデルに関連付けられているものを選択します。
 
    * **[!UICONTROL 新しいステージ]**&#x200B;で、アカウントを移行するステージを選択します。
 
@@ -363,11 +363,11 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. パスのプラス（**+**）アイコンをクリックし、**[!UICONTROL イベントをリッスン]**&#x200B;を選択します。
 
-   ![&#x200B; ジャーニーノードを追加 – イベントをリッスン &#x200B;](../journeys/assets/add-node-event.png){width="400"}
+   ![ ジャーニーノードを追加 – イベントをリッスン ](../journeys/assets/add-node-event.png){width="400"}
 
 1. 右側のノードプロパティで、イベントタイプに「**[!UICONTROL アカウント]**」を選択します。
 
-1. **[!UICONTROL アカウントの選択イベント]**&#x200B;で、**[!UICONTROL 購入グループステージの変更]**&#x200B;を選択します。
+1. **[!UICONTROL Select accounts event]**&#x200B;で、**[!UICONTROL Change in Buying Group Stage]**&#x200B;を選択します。
 
 1. 「**[!UICONTROL イベントを編集]**」をクリックし、イベントの詳細を定義します。
 
@@ -375,16 +375,16 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * **[!UICONTROL 制約を追加]**&#x200B;をクリックし、イベントのトリガーに使用する購買グループのステージ変更を選択します。
 
-     ![ジャーニーノード – アカウントのイベントをリッスン &#x200B;](./assets/stages-event-node-edit-buying-group-stage-change.png){width="700" zoomable="yes"}
+     ![ジャーニーノード – アカウントのイベントをリッスン ](./assets/stages-event-node-edit-buying-group-stage-change.png){width="700" zoomable="yes"}
 
    * 「**[!UICONTROL 完了]**」をクリックします。
 
    イベントは、右側のノードプロパティで定義されます。
 
-   ![ジャーニーノード – アカウントのイベントをリッスン &#x200B;](./assets/stages-event-node-stage-change-properties.png){width="700" zoomable="yes"}
+   ![ジャーニーノード – アカウントのイベントをリッスン ](./assets/stages-event-node-stage-change-properties.png){width="700" zoomable="yes"}
 
 1. 引き続き他の変更を加え、ジャーニーを保存します。
 
 ## 概要動画
 
->[!VIDEO](https://video.tv.adobe.com/v/3448695/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)
