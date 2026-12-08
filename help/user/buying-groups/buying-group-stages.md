@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -113,7 +113,7 @@ ht-degree: 2%
 
    オプションを設定する際には、フローでロジックエラーが発生するのを防ぐためのガードレールとメッセージが組み込まれています。 「_[!UICONTROL キャンセル]_」をクリックしてダイアログを閉じ、変更なしで&#x200B;_[!UICONTROL ステージ]_ タブページに戻ることができます。
 
-1. _[!UICONTROL ステージを選択]_ セクションで、フローの開始ステージと終了ステージを指定します。
+1. _[!UICONTROL Select ステージ]_ セクションで、フローの開始ステージと終了ステージを指定します。
 
    * **[!UICONTROL エントリポイントステージ]** （必須） – 購買グループの商談に1つ以上のエントリステージを指定します。
 
@@ -232,7 +232,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 購買グループのステージモデルを関連付ける既存のソリューションの関心ごとに、ソリューションの関心の詳細を開き、モデルを追加します。 ソリューションの関心を[作成](./solution-interests.md#create-a-solution-interest)するときに、モデルをプロパティに追加することもできます。
 
-1. 「_[!UICONTROL ソリューションへの関心]_」タブを選択します。
+1. 「_[!UICONTROL ソリューションへの関心]_」タブをSelectします。
 
 1. 次のいずれかの方法を使用して、編集するソリューションの関心のプロパティを開きます。
 
@@ -241,9 +241,9 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    ![&#x200B; ソリューションの興味の詳細メニュー](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. 購買グループステージの進行を使用するには、**[!UICONTROL 購買グループステージモデル]**&#x200B;を選択します（オプション）。
+1. 購買グループステージの進行を使用するには、**[!UICONTROL 購買グループステージモデル]**&#x200B;をSelectします（オプション）。
 
-   ![&#x200B; ソリューションの関心に対する購買グループのステージ モデルを選択](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![&#x200B; ソリューションの関心に対する購買グループのステージ モデルをSelectします](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. 必要に応じて、**[!UICONTROL 既存の購買グループを更新]**&#x200B;設定を変更します。
 
@@ -345,7 +345,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * **[!UICONTROL アカウントに対するアクション]**&#x200B;で、**[!UICONTROL 購買グループステージの更新]**&#x200B;を選択します。
 
-   * **[!UICONTROL ソリューションの関心を選択]**&#x200B;するには、購買グループのステージモデルに関連付けられているものを選択します。
+   * **[!UICONTROL Select ソリューションの関心]**&#x200B;で、購買グループのステージモデルに関連付けられているものを選択します。
 
    * **[!UICONTROL 新しいステージ]**&#x200B;で、アカウントを移行するステージを選択します。
 
@@ -367,7 +367,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. 右側のノードプロパティで、イベントタイプに「**[!UICONTROL アカウント]**」を選択します。
 
-1. **[!UICONTROL アカウントの選択イベント]**&#x200B;で、**[!UICONTROL 購入グループステージの変更]**&#x200B;を選択します。
+1. **[!UICONTROL Select accounts event]**&#x200B;で、**[!UICONTROL Change in Buying Group Stage]**&#x200B;を選択します。
 
 1. 「**[!UICONTROL イベントを編集]**」をクリックし、イベントの詳細を定義します。
 
@@ -387,4 +387,4 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 ## 概要動画
 
->[!VIDEO](https://video.tv.adobe.com/v/3448695/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)

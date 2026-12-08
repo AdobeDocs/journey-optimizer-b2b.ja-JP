@@ -1,6 +1,6 @@
 ---
 title: 購買グループの作成
-description: Journey Optimizer B2B editionで、ターゲットを絞ったアカウントジャーニーに対するソリューションの関心とアカウントオーディエンスを選択することで、自動化された購買グループを作成できます。
+description: Adobe Journey Optimizer B2B Editionで対象のアカウントジャーニーに対するソリューションの関心とアカウントオーディエンスを選択することで、自動化された購買グループを作成できます。
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,13 +20,11 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 4%
-
 ---
-
 # 購買グループの作成
 
 購買グループを作成すると、[&#x200B; ソリューションの関心](./solution-interests.md)を通じてアカウントジャーニーで使用できるようになります。
@@ -47,9 +45,9 @@ ht-degree: 4%
 
 ## コンポーネント
 
-1. 使用する各コンポーネントを選択します。
+1. 使用する各コンポーネントをSelectします。
 
-   * **[!UICONTROL ソリューションの関心]** - リストからソリューションの関心を選択します。
+   * **[!UICONTROL ソリューションの関心]** - リストからソリューションの関心をSelectします。
 
    * **[!UICONTROL アカウントオーディエンス]** – 「#」をクリックし、リストからアカウントオーディエンスを選択します。
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## チュートリアルビデオ
 
->[!VIDEO](https://video.tv.adobe.com/v/3451762/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509265/?captions=jpn&learn=on)
