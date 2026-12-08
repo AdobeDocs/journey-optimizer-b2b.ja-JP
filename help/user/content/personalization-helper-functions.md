@@ -1000,9 +1000,9 @@ The following operation gets all the values for the map `identityMap`.
 >
 > 日付パターンが無効な場合、日付はISO標準形式にフォールバックします。
 >
-> [Oracle ドキュメント &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)に要約されているJava日付書式設定関数を使用できます。
+> [Oracle ドキュメント ](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)に要約されているJava日付書式設定関数を使用できます。
 >
-> 書式設定と有効なロケールは、[Oracle ドキュメント &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html)および[&#x200B; サポートされているロケール &#x200B;](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html)に要約されて使用できます。
+> 書式設定と有効なロケールは、[Oracle ドキュメント ](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html)および[ サポートされているロケール ](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html)に要約されて使用できます。
 
 **例**
 
@@ -1828,7 +1828,7 @@ Some edu specific content
 {%= formatNumber(number/double,string) %}: string
 ```
 
-書式設定と有効なロケールは、[Oracle ドキュメント &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html)および[&#x200B; サポートされているロケール &#x200B;](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html){_blank}に要約されて使用できます
+書式設定と有効なロケールは、[Oracle ドキュメント ](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html)および[ サポートされているロケール ](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html){_blank}に要約されて使用できます
 
 **例**
 
@@ -2082,7 +2082,7 @@ Some edu specific content
 | --------- | ----------- |
 | `STRING_1` | チェックの実行対象となる文字列です。 |
 | `STRING_2` | 最初の文字列内で検索する文字列です。 |
-| `CASE_SENSITIVE` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
+| `CASE_SENSITIVE` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
 
 **例**
 
@@ -2114,7 +2114,7 @@ Some edu specific content
 | --------- | ----------- |
 | `STRING_1` | チェックの実行対象となる文字列です。 |
 | `STRING_2` | 最初の文字列内で検索する文字列です。 |
-| `CASE_SENSITIVE` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
+| `CASE_SENSITIVE` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
 
 **例**
 
@@ -2140,7 +2140,7 @@ Some edu specific content
 | --------- | ----------- |
 | `{STRING_1}` | チェックの実行対象となる文字列です。 |
 | `{STRING_2}` | 最初の文字列内で検索する文字列です。 |
-| `{CASE_SENSITIVE}` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
+| `{CASE_SENSITIVE}` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
 
 **例**
 
@@ -2166,7 +2166,7 @@ doesNotEndWith(person.emailAddress,".com")
 | --------- | ----------- |
 | `{STRING_1}` | チェックの実行対象となる文字列です。 |
 | `{STRING_2}` | 最初の文字列内で検索する文字列です。 |
-| `{CASE_SENSITIVE}` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
+| `{CASE_SENSITIVE}` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
 
 **例**
 
@@ -2204,7 +2204,7 @@ doesNotEndWith(person.emailAddress,".com")
 | --------- | ----------- |
 | `{STRING_1}` | チェックの実行対象となる文字列です。 |
 | `{STRING_2}` | 最初の文字列内で検索する文字列です。 |
-| `{CASE_SENSITIVE}` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
+| `{CASE_SENSITIVE}` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 使用可能な値：true（デフォルト）または false。 |
 
 **例**
 
@@ -2535,7 +2535,7 @@ doesNotEndWith(person.emailAddress,".com")
 
 ### 一致する {#matches}
 
-文字列が特定の正規表現に一致するかどうかを判断するには、`matches`関数を使用します。 正規表現でのパターンの一致について詳しくは、[Oracle ドキュメント &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)を参照してください。
+文字列が特定の正規表現に一致するかどうかを判断するには、`matches`関数を使用します。 正規表現でのパターンの一致について詳しくは、[Oracle ドキュメント ](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)を参照してください。
 
 +++構文
 
@@ -2774,7 +2774,7 @@ doesNotEndWith(person.emailAddress,".com")
 | --------- | ----------- |
 | `{STRING_1}` | チェックの実行対象となる文字列です。 |
 | `{STRING_2}` | 最初の文字列内で検索する文字列です。 |
-| `{CASE_SENSITIVE}` | チェックで大文字と小文字が区別されるかどうかを指定するオプションのパラメーターです。 デフォルトでは、trueに設定されています。 |
+| `{CASE_SENSITIVE}` | チェックで大文字と小文字を区別するかどうかを指定するオプションのパラメーターです。 デフォルトでは、trueに設定されています。 |
 
 **例**
 
