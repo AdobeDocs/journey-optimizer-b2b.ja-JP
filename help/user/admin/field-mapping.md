@@ -29,11 +29,11 @@ ht-degree: 98%
 ---
 # デフォルトの XDM フィールド
 
-アカウントオーディエンスデータは、XDM ビジネスアカウントクラスと XDM ビジネス人物クラスの両方で属性として保存されます。 Adobe Experience Platform と Journey Optimizer B2B Edition の間で、データは定期的に同期されます。 次のセクションでは、デフォルトの属性セットを示します。 これらの管理フィールドやその他の管理フィールドに適用されるデータタイプと値の制限については、[ サポートされているフィールドタイプと制限](./xdm-field-management.md#field-types-limits)を参照してください。
+アカウントオーディエンスデータは、XDM ビジネスアカウントクラスと XDM ビジネス人物クラスの両方で属性として保存されます。 Adobe Experience Platform と Journey Optimizer B2B Edition の間で、データは定期的に同期されます。 次のセクションでは、デフォルトの属性セットを示します。 これらの管理フィールドやその他の管理フィールドに適用されるデータタイプと値の制限については、[&#x200B; サポートされているフィールドタイプと制限](./xdm-field-management.md#field-types-limits)を参照してください。
 
 >[!TIP]
 >
->[Experience Platform XDM ドキュメント ](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/tutorials/relationship-b2b){target="_blank"} に記載されているように、XDM ビジネスアカウントユーザー関係クラスを使用することで、XDM ビジネスユーザーと XDM ビジネスアカウントのクラスを多対多の関係でモデル化できます。
+>[Experience Platform XDM ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/tutorials/relationship-b2b){target="_blank"} に記載されているように、XDM ビジネスアカウントユーザー関係クラスを使用することで、XDM ビジネスユーザーと XDM ビジネスアカウントのクラスを多対多の関係でモデル化できます。
 
 >[!NOTE]
 >

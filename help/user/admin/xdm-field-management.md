@@ -53,7 +53,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
    * 「**[!UICONTROL 標準]**」タブと「**[!UICONTROL リレーショナル]**」タブを使用して新しいフィールドを追加し、Journey Optimizer B2B editionで使用できるようにします。
 
-   * 「**[!UICONTROL イベント]**」タブを使用して、ジャーニーイベントノードに使用する [ 特定のAEP エクスペリエンスイベントとその関連フィールドを選択 ](./configure-aep-events.md) します。
+   * 「**[!UICONTROL イベント]**」タブを使用して、ジャーニーイベントノードに使用する [&#x200B; 特定のAEP エクスペリエンスイベントとその関連フィールドを選択 &#x200B;](./configure-aep-events.md) します。
 
 ## サポートされるフィールドタイプと制限 {#field-types-limits}
 
@@ -63,7 +63,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 | XDM タイプ | Journey Optimizer B2B Edition type | 制限 |
 | --- | --- | --- |
-| 文字列 | 文字列 | [既定のXDM フィールド ](./field-mapping.md)の場合は255文字。 その他の管理フィールドには2,000文字。 |
+| 文字列 | 文字列 | [既定のXDM フィールド &#x200B;](./field-mapping.md)の場合は255文字。 その他の管理フィールドには2,000文字。 |
 | 数字（ダブル） | 浮動 | 小数点以下の値は四捨五入できます。 |
 | 整数、long、short、byte | 整数 | -2,147,483,648～2,147,483,647 |
 | ブール | ブール | `true` または `false` |
@@ -82,7 +82,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 フィールド選択を行う際は、次のガイドラインに従います。
 
-* Selectは、[ サポートされているフィールドタイプ ](#field-types-limits)を持つフィールドのみを使用し、それらの値が各タイプの制限内に収まるようにします。
+* Selectは、[&#x200B; サポートされているフィールドタイプ &#x200B;](#field-types-limits)を持つフィールドのみを使用し、それらの値が各タイプの制限内に収まるようにします。
 * 新しいフィールドを追加できるのは、ジャーニーでスキーマを使用した後だけです。
 * フィールドタイプを削除、名前変更、変更すると、ジャーニー機能の問題が発生する場合があります。 スキーマを操作する場合は注意してください。
 * スキーマの名前を変更または削除したり、リレーショナルスキーマのキーを変更したりしないでください。
@@ -94,7 +94,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 * 管理されたフィールドは、ジャーニー、購入グループおよびパーソナライゼーションに表示されます。
 * 更新可能なフィールドは、_アカウントプロファイルを更新_ および _ユーザープロファイルを更新_ ジャーニーノードの制約として機能します。
 
-![XDM設定を示す「標準クラス」タブ ](./assets/xdm-standard.png){width="600" zoomable="yes"}
+![XDM設定を示す「標準クラス」タブ &#x200B;](./assets/xdm-standard.png){width="600" zoomable="yes"}
 
 このリストには、次の 2 つのクラスが含まれています。
 
@@ -109,7 +109,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 結合スキーマからフィールドを選択するには、クラス名をクリックして、管理フィールド選択ダイアログを開きます。 または、_詳細メニュー_ （**...**）をクリックします アイコンをクリックし、管理済みフィールドと更新可能フィールドのどちらかを選択します。
 
-![ 「詳細」メニューアイコンをクリックして、管理フィールドと更新可能フィールドを選択します ](./assets/xdm-classes-standard-more-menu.png){width="550" zoomable="yes"}
+![&#x200B; 「詳細」メニューアイコンをクリックして、管理フィールドと更新可能フィールドを選択します &#x200B;](./assets/xdm-classes-standard-more-menu.png){width="550" zoomable="yes"}
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
    「_[!UICONTROL 検索]_」フィールドを使用して、表示されたリストを名前でフィルタリングします。 **[!UICONTROL 選択したフィールドのみを表示]** スライダーを使用して、現在の選択を確認します。
 
-   ![設定可能なフィールドオプションを表示する標準XDM スキーマの管理フィールド選択ダイアログ ](assets/xdm-standard-managed-fields.png){width="450" zoomable="yes"}
+   ![設定可能なフィールドオプションを表示する標準XDM スキーマの管理フィールド選択ダイアログ &#x200B;](assets/xdm-standard-managed-fields.png){width="450" zoomable="yes"}
 
 1. 「**[!UICONTROL 保存]**」をクリックして、選択を確定します。
 
@@ -131,7 +131,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 **[!UICONTROL アカウントプロファイルの更新]**&#x200B;または&#x200B;**[!UICONTROL 人物プロファイルの更新]** ジャーニーアクションを使用して変更するフィールドを選択するには、更新可能なフィールドを設定します。
 
-更新可能なフィールドを設定する前に、カスタムデータセットに存在する必要があります。 カスタムデータセットワークフローの説明については、[ データセットの作成とデータの取り込み ](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"} および **[!UICONTROL スキーマからデータセットを作成]** オプションの使用を参照してください。 このデータセットは、更新可能なフィールドを分離するために使用されます。 更新可能なすべてのフィールドは、このデータセットに含める必要があります。
+更新可能なフィールドを設定する前に、カスタムデータセットに存在する必要があります。 カスタムデータセットワークフローの説明については、[&#x200B; データセットの作成とデータの取り込み &#x200B;](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"} および **[!UICONTROL スキーマからデータセットを作成]** オプションの使用を参照してください。 このデータセットは、更新可能なフィールドを分離するために使用されます。 更新可能なすべてのフィールドは、このデータセットに含める必要があります。
 
 >[!IMPORTANT]
 >
@@ -146,13 +146,13 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 1. 選択したデータセットからフィールドを選択します。
 
-   ![XDM スキーマ設定のデータセットから更新可能なフィールドを選択するためのダイアログ ](./assets/xdm-select-updateable.png){width="450" zoomable="yes"}
+   ![XDM スキーマ設定のデータセットから更新可能なフィールドを選択するためのダイアログ &#x200B;](./assets/xdm-select-updateable.png){width="450" zoomable="yes"}
 
 1. 「**[!UICONTROL 保存]**」をクリックして変更を適用します。
 
 ### リレーショナルスキーマ
 
-リレーショナルスキーマを使用すると、カスタムデータクラスを作成できます。 複数のデータセットにアクセスできるので、データのニーズに合わせてカスタマイズされたクラスを作成できます。 購入、ライセンス、イベント登録などのビジネスエンティティに対して、[ リレーショナルスキーマ ](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/relational#)をジャーニーの決定やメールのパーソナライズに使用します。 1つのスキーマにつき、最大20個のスキーマと最大50個のフィールドを選択できます。
+リレーショナルスキーマを使用すると、カスタムデータクラスを作成できます。 複数のデータセットにアクセスできるので、データのニーズに合わせてカスタマイズされたクラスを作成できます。 購入、ライセンス、イベント登録などのビジネスエンティティに対して、[&#x200B; リレーショナルスキーマ &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/relational#)をジャーニーの決定やメールのパーソナライズに使用します。 1つのスキーマにつき、最大20個のスキーマと最大50個のフィールドを選択できます。
 
 設定されたリレーショナルスキーマとフィールドの使用をサポートする機能は複数あります。
 
@@ -185,7 +185,7 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 1. 「**[!UICONTROL リレーショナル]**」タブを選択して、スキーマを表示します。
 
-   ![Adobe Journey Optimizer B2B editionのビジネスエンティティフィールドを示す、スキーマエディターの「リレーショナルスキーマ」タブ ](assets/xdm-relational.png){width="600" zoomable="yes"}
+   ![Adobe Journey Optimizer B2B editionのビジネスエンティティフィールドを示す、スキーマエディターの「リレーショナルスキーマ」タブ &#x200B;](assets/xdm-relational.png){width="600" zoomable="yes"}
 
 1. 「**[!UICONTROL リレーショナル XDM スキーマを選択]**」をクリックします。
 
@@ -195,17 +195,17 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
 1. リレーショナルスキーマを選択して、「**[!UICONTROL 次へ]**」をクリックします。
 
-   ![ ダイアログでのリレーショナルスキーマの選択 ](./assets/xdm-classes-relational-select-schema-dialog.png){width="500" zoomable="yes"}
+   ![&#x200B; ダイアログでのリレーショナルスキーマの選択 &#x200B;](./assets/xdm-classes-relational-select-schema-dialog.png){width="500" zoomable="yes"}
 
 1. 名前空間を入力するか、デフォルトの名前空間を使用します。 「**[!UICONTROL 次へ]**」をクリックします。
 
    名前空間は1回のみ設定でき、このアクションを元に戻すことはできません。
 
-   ![ 名前空間を作成ダイアログのデフォルトの名前空間 ](./assets/xdm-classes-relational-create-namespace.png){width="400" zoomable="yes"}
+   ![&#x200B; 名前空間を作成ダイアログのデフォルトの名前空間 &#x200B;](./assets/xdm-classes-relational-create-namespace.png){width="400" zoomable="yes"}
 
 1. リレーショナルスキーマフィールドを確認します。
 
-   _情報_ ![ 情報アイコン ](../assets/do-not-localize/icon-info-light.svg) アイコンをクリックして、フィールドメタデータを表示します。
+   _情報_ ![&#x200B; 情報アイコン &#x200B;](../assets/do-not-localize/icon-info-light.svg) アイコンをクリックして、フィールドメタデータを表示します。
 
 1. ジャーニーおよびパーソナライゼーション用に有効にするフィールドを選択します。
 
@@ -217,6 +217,6 @@ XDMを理解し、データエンジニアまたはB2B カスタマーデータ�
 
    「_[!UICONTROL 検索]_」フィールドを使用して、表示されたリストを名前でフィルタリングします。 **[!UICONTROL 選択したフィールドのみを表示]** スライダーを使用して、現在の選択を確認します。
 
-   ![ ダイアログでリレーショナルスキーマのフィールドを選択 ](./assets/xdm-classes-relational-select-schema-fields.png){width="500" zoomable="yes"}
+   ![&#x200B; ダイアログでリレーショナルスキーマのフィールドを選択 &#x200B;](./assets/xdm-classes-relational-select-schema-fields.png){width="500" zoomable="yes"}
 
 1. 「**[!UICONTROL 保存]**」をクリックします。
